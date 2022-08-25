@@ -1,7 +1,6 @@
-# Erreurs
 Le bot pourra rencontrer plusieurs types d'erreur, dont les codes d'identification sont recensés ici.
 
-## Différents types d'erreur :
+# Différents types d'erreur :
 ### 100 : Commande non reconnue
 > La commande n'est pas trouvée dans la liste des commandes possibles.
 
