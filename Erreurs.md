@@ -7,6 +7,9 @@ Le bot pourra rencontrer plusieurs types d'erreur, dont les codes d'identificati
 ### 101 : Permissions manquantes
 > L'auteur de la commande ne possède pas les permissions requises pour effectuer cette commande.
 
+### 102 : Commande en cours de développement
+> La commande est encore en cours de développement, même si elle s'affiche sur la liste des commandes, elle ne peut pas être effectuée pour le moment
+
 ### 200 : Commande provenant d'un bot
 > L'auteur de la commande est un bot et ne peut donc pas la faire exécuter.
 
