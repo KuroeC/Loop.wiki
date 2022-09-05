@@ -13,6 +13,9 @@ Le bot pourra rencontrer plusieurs types d'erreur, dont les codes d'identificati
 ### 200 : Commande provenant d'un bot
 > L'auteur de la commande est un bot et ne peut donc pas la faire exécuter.
 
+### 201 : Commande effectuée sur le mauvais salon
+> Cette erreur arrive quand on appelle la commande "anonyme" sur un serveur et non dans les messages privés du bot, ou alors quand les commandes de configuration du serveur sont effectuées en message privé.
+
 ### 300 : Action impossible
 > La commande ne peut être effectuée car l'utilisateur ciblé possède des droits d'administrateur ou est cible de dérogations.
 
